@@ -1,0 +1,705 @@
+{
+  "recipes": [
+    {
+      "id": "air-fryer-chicken-wings",
+      "cat": "airfryer",
+      "title": "Crispy Air Fryer Chicken Wings",
+      "desc": "Shatteringly crispy skin, juicy inside — no deep fryer, no splashing oil. The baking powder trick does all the work.",
+      "time": "30 min",
+      "serves": "4",
+      "protein": "26 g protein",
+      "ingredients": [
+        "1 kg (2 lb) chicken wings, split",
+        "1 tbsp baking powder (not soda)",
+        "1 tsp salt",
+        "1 tsp garlic powder",
+        "1 tsp smoked paprika",
+        "1/2 tsp black pepper",
+        "Your favourite sauce, to toss (optional)"
+      ],
+      "steps": [
+        "Pat the wings completely dry with paper towels — this is the secret to crispy skin.",
+        "Toss with baking powder, salt, garlic powder, paprika and pepper until evenly coated.",
+        "Arrange in a single layer in the air fryer basket, skin side up. Don't crowd them.",
+        "Cook at 200°C (400°F) for 25–28 minutes, flipping halfway, until deep golden and crisp.",
+        "Rest 2 minutes, toss in sauce if using, and serve hot."
+      ],
+      "tip": "Cooking for a crowd? Do two batches — crowded wings steam instead of crisping.",
+      "img": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "air-fryer-salmon",
+      "cat": "airfryer",
+      "title": "Air Fryer Salmon with Lemon",
+      "desc": "Flaky, tender salmon with a savoury crust in 8 minutes flat. The easiest healthy dinner in this whole collection.",
+      "time": "15 min",
+      "serves": "2",
+      "protein": "34 g protein",
+      "ingredients": [
+        "2 salmon fillets (about 150 g / 5 oz each)",
+        "1 tbsp olive oil",
+        "1 tsp garlic powder",
+        "1 tsp paprika",
+        "1/2 tsp salt",
+        "1/4 tsp black pepper",
+        "Lemon wedges and fresh herbs, to serve"
+      ],
+      "steps": [
+        "Pat the salmon dry and rub all over with olive oil.",
+        "Mix the garlic powder, paprika, salt and pepper; sprinkle generously over the fillets.",
+        "Place in the air fryer, skin side down, with space between them.",
+        "Cook at 200°C (400°F) for 7–9 minutes, until it flakes easily with a fork.",
+        "Squeeze over lemon, scatter herbs, and serve with salad or greens."
+      ],
+      "tip": "Thick fillets need the full 9 minutes; thin ones are done at 7. Check early rather than late.",
+      "img": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "air-fryer-fries",
+      "cat": "airfryer",
+      "title": "Crispy Air Fryer French Fries",
+      "desc": "Golden, crunchy fries with a fluffy middle — made with just one spoon of oil. Better than the frozen bag, honestly.",
+      "time": "25 min",
+      "serves": "4",
+      "protein": "3 g protein",
+      "ingredients": [
+        "4 large potatoes (about 800 g)",
+        "1 tbsp olive oil",
+        "1 tsp salt",
+        "1/2 tsp garlic powder",
+        "1/2 tsp paprika",
+        "Ketchup or mayo, to serve"
+      ],
+      "steps": [
+        "Cut the potatoes into even sticks, about 1 cm thick.",
+        "Soak in cold water for 20 minutes, then drain and pat very dry. This removes starch so they crisp up.",
+        "Toss with oil, salt, garlic powder and paprika.",
+        "Air fry at 190°C (375°F) for 18–22 minutes, shaking the basket twice, until golden and crisp.",
+        "Season once more with a pinch of salt and serve immediately."
+      ],
+      "tip": "No time to soak? They still work — just add 3–4 extra minutes and shake one more time.",
+      "img": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "air-fryer-chicken-tenders",
+      "cat": "airfryer",
+      "title": "Air Fryer Chicken Tenders",
+      "desc": "Crunchy breadcrumb coating, juicy chicken inside, zero frying oil. Kids and adults fight over the last one.",
+      "time": "25 min",
+      "serves": "4",
+      "protein": "32 g protein",
+      "ingredients": [
+        "500 g (1 lb) chicken tenders or sliced breast",
+        "60 g (1 cup) panko breadcrumbs",
+        "40 g (1/3 cup) flour",
+        "2 eggs, beaten",
+        "1 tsp paprika",
+        "1 tsp garlic powder",
+        "Salt and pepper",
+        "Oil spray"
+      ],
+      "steps": [
+        "Set up three bowls: flour with the spices, beaten eggs, and panko.",
+        "Coat each tender in flour, then egg, then panko — press the crumbs on well.",
+        "Spray lightly with oil and place in a single layer in the basket.",
+        "Cook at 200°C (400°F) for 10–12 minutes, flipping halfway, until golden and cooked through (74°C / 165°F inside).",
+        "Serve with your favourite dip — honey mustard is elite here."
+      ],
+      "tip": "A light oil spray on the panko is what makes it turn properly golden instead of pale.",
+      "img": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "chicken-burrito-bowl",
+      "cat": "protein",
+      "title": "High-Protein Chicken Burrito Bowl",
+      "desc": "Chipotle-style bowl loaded with seasoned chicken, rice, beans and avocado. Big protein, bigger flavour.",
+      "time": "25 min",
+      "serves": "2",
+      "protein": "48 g protein",
+      "ingredients": [
+        "2 chicken breasts (about 400 g)",
+        "200 g (1 cup) cooked rice",
+        "1 can (400 g) black beans, drained",
+        "150 g (1 cup) sweetcorn",
+        "1 avocado, sliced",
+        "10 cherry tomatoes, halved",
+        "1 tsp each paprika, cumin and garlic powder",
+        "Juice of 1 lime",
+        "Salt, pepper and olive oil"
+      ],
+      "steps": [
+        "Rub the chicken with the spices, salt, pepper and a drizzle of oil.",
+        "Sear in a hot pan 6–7 minutes per side until cooked through. Rest 5 minutes, then slice.",
+        "Warm the beans and corn in the same pan with a pinch of salt and half the lime juice.",
+        "Build the bowls: rice first, then beans, corn, tomatoes, avocado and chicken.",
+        "Finish with the rest of the lime juice and an extra pinch of salt."
+      ],
+      "tip": "Add a spoon of Greek yogurt on top — tastes like sour cream, adds even more protein.",
+      "img": "https://images.unsplash.com/photo-1566740933430-b5e70b06d2d5?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "greek-yogurt-chicken-salad",
+      "cat": "protein",
+      "title": "Greek Yogurt Chicken Salad",
+      "desc": "All the creamy comfort of chicken salad, none of the heavy mayo. Crunchy celery, sweet grapes, fresh dill.",
+      "time": "15 min",
+      "serves": "3",
+      "protein": "38 g protein",
+      "ingredients": [
+        "400 g cooked chicken, shredded or diced",
+        "200 g (3/4 cup) Greek yogurt (0% or 2%)",
+        "2 celery stalks, finely chopped",
+        "100 g red grapes, halved",
+        "40 g walnuts, chopped (optional)",
+        "1 tbsp lemon juice",
+        "1 tsp Dijon mustard",
+        "Fresh dill, salt and pepper"
+      ],
+      "steps": [
+        "Whisk the yogurt, lemon juice, mustard, salt and pepper in a large bowl.",
+        "Add the chicken, celery, grapes and walnuts.",
+        "Fold everything together until evenly coated.",
+        "Chill at least 15 minutes so the flavours come together.",
+        "Serve in lettuce cups, on toast, or straight from the bowl."
+      ],
+      "tip": "Rotisserie chicken makes this a true 15-minute, no-cooking recipe.",
+      "img": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "protein-egg-muffins",
+      "cat": "protein",
+      "title": "Protein Egg Muffins",
+      "desc": "Grab-and-go breakfast muffins packed with eggs, cheese and veggies. Make 12 on Sunday, eat well all week.",
+      "time": "30 min",
+      "serves": "6 (12 muffins)",
+      "protein": "12 g protein each",
+      "ingredients": [
+        "10 eggs",
+        "100 g (1 cup) shredded cheese",
+        "100 g diced ham or cooked chicken",
+        "1 bell pepper, finely diced",
+        "2 handfuls spinach, chopped",
+        "3 spring onions, sliced",
+        "Salt, pepper and a pinch of paprika"
+      ],
+      "steps": [
+        "Heat the oven to 180°C (350°F). Grease a 12-cup muffin tin well.",
+        "Whisk the eggs with salt, pepper and paprika.",
+        "Divide the ham, pepper, spinach and spring onions between the cups.",
+        "Pour the egg mixture over, filling each cup about 3/4 full. Top with cheese.",
+        "Bake 18–20 minutes until set and lightly golden. Cool 5 minutes before removing."
+      ],
+      "tip": "They keep 4 days in the fridge and reheat in 30 seconds in the microwave.",
+      "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "beef-broccoli",
+      "cat": "protein",
+      "title": "Beef & Broccoli Stir Fry",
+      "desc": "Takeout flavour, homemade protein. Tender beef, glossy savoury sauce and broccoli that stays bright green.",
+      "time": "20 min",
+      "serves": "3",
+      "protein": "36 g protein",
+      "ingredients": [
+        "500 g beef strips (flank or sirloin)",
+        "300 g broccoli florets",
+        "3 tbsp soy sauce",
+        "1 tbsp honey",
+        "1 tbsp cornstarch",
+        "3 garlic cloves, minced",
+        "1 tsp grated ginger",
+        "1 tbsp sesame or neutral oil",
+        "Cooked rice, to serve"
+      ],
+      "steps": [
+        "Toss the beef with the cornstarch, half the soy sauce and a pinch of salt. Set aside 5 minutes.",
+        "Blanch the broccoli in boiling water for 2 minutes; drain.",
+        "Sear the beef in hot oil for 2–3 minutes until browned. Remove from the pan.",
+        "In the same pan, sizzle garlic and ginger for 30 seconds. Add remaining soy sauce, honey and 80 ml water.",
+        "Return beef and broccoli; toss 1–2 minutes until the sauce turns glossy. Serve over rice."
+      ],
+      "tip": "Slicing the beef against the grain is what keeps it tender — look for the lines in the meat and cut across them.",
+      "img": "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "creamy-garlic-pasta",
+      "cat": "pasta",
+      "title": "Creamy Garlic Pasta",
+      "desc": "Silky, garlicky, ready before the pasta water even feels long. Pantry ingredients, restaurant feeling.",
+      "time": "20 min",
+      "serves": "3",
+      "protein": "14 g protein",
+      "ingredients": [
+        "300 g spaghetti or penne",
+        "4 garlic cloves, thinly sliced",
+        "200 ml (3/4 cup) cream",
+        "50 g grated parmesan, plus more to serve",
+        "2 tbsp butter",
+        "1 tbsp olive oil",
+        "Chilli flakes (optional)",
+        "Salt, pepper and parsley"
+      ],
+      "steps": [
+        "Cook the pasta in well-salted water. Save 250 ml of the pasta water before draining.",
+        "Meanwhile, gently fry the garlic in butter and oil over low heat until pale gold — don't let it burn.",
+        "Pour in the cream and simmer 2 minutes.",
+        "Add the drained pasta with a splash of pasta water and the parmesan. Toss until glossy, loosening with more water as needed.",
+        "Season, shower with extra parmesan and parsley, and serve straight away."
+      ],
+      "tip": "Pasta water is liquid gold — its starch is what makes the sauce cling instead of pool.",
+      "img": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "quick-bolognese",
+      "cat": "pasta",
+      "title": "30-Minute Spaghetti Bolognese",
+      "desc": "The weeknight version of the Italian classic — rich, meaty and on the table in half an hour, no shortcuts on flavour.",
+      "time": "30 min",
+      "serves": "4",
+      "protein": "30 g protein",
+      "ingredients": [
+        "400 g spaghetti",
+        "500 g ground beef",
+        "1 onion, finely chopped",
+        "2 garlic cloves, minced",
+        "400 g canned chopped tomatoes",
+        "2 tbsp tomato paste",
+        "1 tsp dried oregano",
+        "1 tsp sugar",
+        "Olive oil, salt and pepper",
+        "Parmesan and basil, to serve"
+      ],
+      "steps": [
+        "Brown the beef in olive oil over high heat, breaking it up. Drain excess fat if needed.",
+        "Add onion and cook 4 minutes until soft; stir in garlic and tomato paste for 1 minute.",
+        "Pour in the tomatoes, oregano, sugar, salt and pepper. Simmer 15 minutes, partially covered.",
+        "Meanwhile cook the spaghetti in salted water; save a mug of pasta water.",
+        "Toss pasta through the sauce with a splash of pasta water. Serve with parmesan and basil."
+      ],
+      "tip": "The teaspoon of sugar doesn't sweeten it — it balances the tomato acidity. Don't skip it.",
+      "img": "https://images.unsplash.com/photo-1598866594230-a7c12756260f?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "chicken-alfredo",
+      "cat": "pasta",
+      "title": "Chicken Alfredo Pasta",
+      "desc": "Golden chicken over fettuccine wrapped in a creamy parmesan sauce. Comfort food that takes 25 minutes, tops.",
+      "time": "25 min",
+      "serves": "3",
+      "protein": "42 g protein",
+      "ingredients": [
+        "300 g fettuccine",
+        "2 chicken breasts",
+        "250 ml (1 cup) cream",
+        "60 g grated parmesan",
+        "2 tbsp butter",
+        "2 garlic cloves, minced",
+        "1 tsp Italian seasoning",
+        "Salt, pepper and parsley"
+      ],
+      "steps": [
+        "Season the chicken with Italian seasoning, salt and pepper. Sear in butter 6–7 minutes per side; rest, then slice.",
+        "Cook the fettuccine in salted water; save 200 ml pasta water.",
+        "In the chicken pan, melt a little more butter and soften the garlic for 30 seconds.",
+        "Add cream, simmer 2–3 minutes, then stir in parmesan until melted. Loosen with pasta water.",
+        "Toss in the pasta, top with sliced chicken and parsley. Serve immediately."
+      ],
+      "tip": "Take the sauce off the heat before adding parmesan — boiling makes it grainy.",
+      "img": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "tuna-pasta-bake",
+      "cat": "pasta",
+      "title": "Creamy Tuna Pasta Bake",
+      "desc": "Golden, bubbly, cheesy — the budget bake that feeds the whole table from cans and a bag of pasta.",
+      "time": "35 min",
+      "serves": "4",
+      "protein": "28 g protein",
+      "ingredients": [
+        "350 g penne",
+        "2 cans tuna (about 290 g drained)",
+        "300 ml (1 1/4 cups) milk",
+        "150 ml cream or extra milk",
+        "2 tbsp butter + 2 tbsp flour",
+        "150 g sweetcorn",
+        "120 g grated cheddar",
+        "1 tsp mustard",
+        "Salt, pepper and parsley"
+      ],
+      "steps": [
+        "Cook the penne 2 minutes less than the packet says. Drain.",
+        "Melt the butter, stir in the flour for 1 minute, then slowly whisk in the milk until you have a smooth sauce. Simmer 3 minutes.",
+        "Off the heat, stir in mustard, half the cheese, tuna and sweetcorn. Season well.",
+        "Fold through the pasta and tip into a baking dish. Top with the remaining cheese.",
+        "Bake at 200°C (400°F) for 15–18 minutes until golden and bubbling. Scatter parsley and serve."
+      ],
+      "tip": "A handful of frozen peas thrown in with the tuna adds colour and nobody ever complains.",
+      "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "lemon-garlic-butter-chicken",
+      "cat": "quick15",
+      "title": "15-Minute Lemon Garlic Butter Chicken",
+      "desc": "Juicy seared chicken in a bright lemon garlic butter sauce. One pan, 15 minutes, tastes like you tried much harder.",
+      "time": "15 min",
+      "serves": "3",
+      "protein": "38 g protein",
+      "ingredients": [
+        "3 chicken breasts, sliced in half lengthways",
+        "3 tbsp butter",
+        "4 garlic cloves, minced",
+        "Juice and zest of 1 lemon",
+        "100 ml (scant 1/2 cup) chicken stock",
+        "1 tsp honey",
+        "Salt, pepper and paprika",
+        "Fresh parsley, chopped"
+      ],
+      "steps": [
+        "Season the chicken with salt, pepper and paprika. Sear in a hot, lightly oiled pan 4–5 minutes per side until golden and cooked through. Set aside.",
+        "Lower the heat. Melt the butter and cook the garlic for 30 seconds until fragrant.",
+        "Add the stock, lemon juice, zest and honey. Simmer 2 minutes, scraping up the golden bits.",
+        "Return the chicken to the pan and spoon the sauce over for 1 minute.",
+        "Scatter with parsley and serve with rice, pasta or crusty bread to catch the sauce."
+      ],
+      "tip": "Slicing the breasts in half makes them cook evenly and fast — no dry edges, no raw middle.",
+      "img": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "chicken-stir-fry-15",
+      "cat": "quick15",
+      "title": "15-Minute Chicken Stir Fry",
+      "desc": "Tender chicken, crunchy colourful veggies and a savoury sauce, all in one pan. Faster than ordering takeout.",
+      "time": "15 min",
+      "serves": "3",
+      "protein": "35 g protein",
+      "ingredients": [
+        "500 g chicken breast, cut in bite-size pieces",
+        "1 bell pepper, sliced",
+        "1 small head broccoli, in florets",
+        "1 zucchini, half-moons",
+        "3 tbsp soy sauce",
+        "1 tbsp honey",
+        "1 tbsp cornstarch",
+        "2 garlic cloves, minced",
+        "Oil, salt and pepper"
+      ],
+      "steps": [
+        "Toss the chicken with the cornstarch, 1 tbsp soy sauce, salt and pepper.",
+        "Sear in a very hot, oiled pan for 4–5 minutes until golden. Remove.",
+        "Stir fry the vegetables in the same pan for 3–4 minutes — keep them crunchy.",
+        "Return the chicken. Add remaining soy sauce, honey, garlic and 3 tbsp water.",
+        "Toss 1–2 minutes until glossy. Serve over rice or noodles."
+      ],
+      "tip": "The pan must be properly hot before the chicken goes in — that's how you get colour instead of steam.",
+      "img": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "garlic-butter-shrimp",
+      "cat": "quick15",
+      "title": "Garlic Butter Shrimp",
+      "desc": "Plump shrimp in sizzling garlic butter with a squeeze of lemon. 10 minutes and it feels like a restaurant starter.",
+      "time": "10 min",
+      "serves": "2",
+      "protein": "24 g protein",
+      "ingredients": [
+        "300 g raw shrimp, peeled",
+        "3 tbsp butter",
+        "4 garlic cloves, minced",
+        "1/2 tsp chilli flakes",
+        "Juice of 1/2 lemon",
+        "Salt and pepper",
+        "Fresh parsley, chopped",
+        "Crusty bread or rice, to serve"
+      ],
+      "steps": [
+        "Pat the shrimp dry and season with salt and pepper.",
+        "Melt the butter in a large pan over medium-high heat. Add garlic and chilli flakes for 30 seconds.",
+        "Add the shrimp in a single layer. Cook 1–2 minutes per side until pink and curled.",
+        "Squeeze over the lemon, scatter parsley, and toss once.",
+        "Serve immediately with bread to mop up every drop of butter."
+      ],
+      "tip": "Shrimp are done the second they turn pink and form a C. An O shape means overcooked.",
+      "img": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "quick-beef-tacos",
+      "cat": "quick15",
+      "title": "15-Minute Beef Tacos",
+      "desc": "Sizzling spiced beef, warm tortillas, crunchy toppings. Taco night, on a weeknight, with time to spare.",
+      "time": "15 min",
+      "serves": "4 (8 tacos)",
+      "protein": "27 g protein",
+      "ingredients": [
+        "500 g ground beef",
+        "8 small tortillas",
+        "2 tsp smoked paprika",
+        "1 tsp cumin",
+        "1 tsp garlic powder",
+        "1/2 tsp chilli powder",
+        "1 tomato, diced",
+        "1/2 red onion, finely diced",
+        "Shredded lettuce and cheese",
+        "Lime wedges and yogurt or sour cream"
+      ],
+      "steps": [
+        "Brown the beef in a hot dry pan, breaking it up, for 5–6 minutes. Drain the fat.",
+        "Stir in the spices with 3 tbsp water; simmer 2 minutes until coated and juicy.",
+        "Warm the tortillas in a dry pan or directly over a flame for 20 seconds each.",
+        "Fill each tortilla with beef, lettuce, tomato, onion and cheese.",
+        "Finish with a squeeze of lime and a spoon of yogurt. Eat immediately."
+      ],
+      "tip": "Warming the tortillas is non-negotiable — cold ones crack and taste like cardboard.",
+      "img": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "veggie-fried-rice",
+      "cat": "quick15",
+      "title": "Easy Veggie Fried Rice",
+      "desc": "The best use of leftover rice ever. Colourful veggies, scrambled egg and a savoury soy glaze in 12 minutes.",
+      "time": "12 min",
+      "serves": "3",
+      "protein": "11 g protein",
+      "ingredients": [
+        "400 g cooked rice, cold (day-old is best)",
+        "3 eggs, beaten",
+        "150 g frozen peas and carrots",
+        "3 spring onions, sliced",
+        "2 tbsp soy sauce",
+        "1 tbsp sesame oil",
+        "2 garlic cloves, minced",
+        "1 tbsp neutral oil"
+      ],
+      "steps": [
+        "Scramble the eggs in hot oil for 1 minute; set aside while still soft.",
+        "In the same pan, stir fry garlic, peas and carrots for 2 minutes.",
+        "Add the cold rice, breaking up any clumps. Fry 3–4 minutes until hot and slightly crisp at the edges.",
+        "Pour the soy sauce around the edge of the pan so it sizzles, then toss everything together.",
+        "Fold back the egg, drizzle sesame oil, scatter spring onions and serve."
+      ],
+      "tip": "Fresh, warm rice goes mushy. No leftovers? Cook rice, spread it on a tray and chill 30 minutes.",
+      "img": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "beef-bulgogi-meal-prep",
+      "cat": "mealprep",
+      "title": "Beef Bulgogi Meal Prep Bowls",
+      "desc": "Sweet-savoury caramelised beef, fluffy rice and crunchy veggies, portioned for the whole week. The meal prep everyone actually finishes.",
+      "time": "30 min",
+      "serves": "4 boxes",
+      "protein": "34 g protein",
+      "ingredients": [
+        "600 g beef, very thinly sliced",
+        "300 g (1 1/2 cups) rice",
+        "4 tbsp soy sauce",
+        "2 tbsp brown sugar",
+        "1 tbsp sesame oil",
+        "3 garlic cloves, minced",
+        "1 pear or apple, grated (optional, tenderises)",
+        "2 carrots, julienned",
+        "1 cucumber, sliced",
+        "Sesame seeds and spring onions"
+      ],
+      "steps": [
+        "Cook the rice and let it cool slightly.",
+        "Mix soy sauce, sugar, sesame oil, garlic and grated pear. Marinate the beef at least 15 minutes (overnight is even better).",
+        "Sear the beef in a very hot pan in two batches, 3–4 minutes, until caramelised at the edges.",
+        "Divide rice, beef, carrots and cucumber between 4 containers.",
+        "Top with sesame seeds and spring onions. Fridge up to 4 days; reheat the beef and rice box 2 minutes."
+      ],
+      "tip": "Cook the beef in batches — one crowded batch boils in its marinade instead of caramelising.",
+      "img": "https://images.unsplash.com/photo-1580651315530-69c8e0026377?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "chicken-rice-meal-prep",
+      "cat": "mealprep",
+      "title": "Chicken & Rice Meal Prep",
+      "desc": "The classic bodybuilder lunch, made actually tasty: juicy seasoned chicken, fluffy rice and a fresh tomato side.",
+      "time": "25 min",
+      "serves": "4 boxes",
+      "protein": "45 g protein",
+      "ingredients": [
+        "700 g chicken breast",
+        "300 g (1 1/2 cups) rice",
+        "2 tsp paprika",
+        "1 tsp garlic powder",
+        "1 tsp dried herbs",
+        "4 tomatoes, diced, or 200 g cherry tomatoes",
+        "1 tbsp olive oil",
+        "Salt and pepper",
+        "Green sauce or hot sauce, to serve (optional)"
+      ],
+      "steps": [
+        "Cook the rice; keep warm.",
+        "Rub the chicken with the spices, herbs, salt, pepper and olive oil.",
+        "Sear 6–7 minutes per side until cooked through. Rest 5 minutes, then slice.",
+        "Divide rice, chicken and tomatoes between 4 containers.",
+        "Add sauce when serving, not before — it keeps everything fresher. Fridge up to 4 days."
+      ],
+      "tip": "Slice the chicken after resting, not before cooking — it stays noticeably juicier all week.",
+      "img": "https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "turkey-meatball-meal-prep",
+      "cat": "mealprep",
+      "title": "Turkey Meatballs with Zoodles",
+      "desc": "Juicy turkey meatballs in marinara over zucchini noodles. Light, high-protein and ready in four grab-and-go boxes.",
+      "time": "30 min",
+      "serves": "4 boxes",
+      "protein": "33 g protein",
+      "ingredients": [
+        "600 g ground turkey",
+        "50 g (1/2 cup) breadcrumbs",
+        "1 egg",
+        "2 garlic cloves, minced",
+        "1 tsp Italian seasoning",
+        "400 g marinara sauce",
+        "3 zucchini, spiralised (or 400 g zoodles)",
+        "Parmesan shavings and parsley",
+        "Salt and pepper"
+      ],
+      "steps": [
+        "Mix turkey, breadcrumbs, egg, garlic, seasoning, salt and pepper. Roll into 16 meatballs.",
+        "Brown the meatballs in an oiled pan, turning, for 6–8 minutes.",
+        "Pour in the marinara, cover and simmer 8 minutes until cooked through.",
+        "Divide the zoodles between 4 containers and top with meatballs and sauce.",
+        "Finish with parmesan and parsley. Fridge up to 4 days; reheat 2–3 minutes (the zoodles soften as they warm)."
+      ],
+      "tip": "Don't salt the zoodles ahead — they release water. Season only when you eat.",
+      "img": "https://images.unsplash.com/photo-1594221708779-94832f4320d1?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "berry-overnight-oats",
+      "cat": "mealprep",
+      "title": "Berry Overnight Oats",
+      "desc": "Five minutes tonight, breakfast ready all week. Creamy oats layered with berries — tastes like dessert, eats like a plan.",
+      "time": "5 min + chilling",
+      "serves": "4 jars",
+      "protein": "13 g protein",
+      "ingredients": [
+        "200 g (2 cups) rolled oats",
+        "400 g Greek yogurt",
+        "250 ml (1 cup) milk",
+        "2 tbsp honey or maple syrup",
+        "2 tbsp chia seeds",
+        "1 tsp vanilla",
+        "200 g mixed berries, fresh or frozen"
+      ],
+      "steps": [
+        "Stir the oats, yogurt, milk, honey, chia and vanilla together in a big bowl.",
+        "Fold in half the berries.",
+        "Divide between 4 jars or containers and top with the remaining berries.",
+        "Cover and chill at least 4 hours, ideally overnight.",
+        "Eat cold straight from the jar, or warm 1 minute if you prefer. Keeps 4 days."
+      ],
+      "tip": "Frozen berries are the move — as they thaw overnight they release juice that swirls through the oats.",
+      "img": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "chocolate-mousse",
+      "cat": "desserts",
+      "title": "3-Ingredient Chocolate Mousse",
+      "desc": "Rich, airy, deeply chocolatey — with just three ingredients and no baking. The most-saved dessert on the board.",
+      "time": "10 min + chilling",
+      "serves": "4",
+      "protein": "5 g protein",
+      "ingredients": [
+        "200 g dark chocolate (60–70%), chopped",
+        "300 ml (1 1/4 cups) cold double cream",
+        "2 tbsp sugar (optional)",
+        "Pinch of salt",
+        "Whipped cream and chocolate shavings, to serve (optional)"
+      ],
+      "steps": [
+        "Melt the chocolate in a bowl over simmering water (or in short microwave bursts). Stir in the salt and let cool 5 minutes.",
+        "Whip the cold cream (with the sugar, if using) to soft peaks.",
+        "Fold one third of the cream into the chocolate to lighten it.",
+        "Fold in the rest gently, keeping as much air as possible.",
+        "Spoon into glasses and chill at least 2 hours. Top and serve."
+      ],
+      "tip": "The chocolate must be warm, not hot — hot chocolate melts the cream and the mousse turns soupy.",
+      "img": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "no-bake-cheesecake-cups",
+      "cat": "desserts",
+      "title": "No-Bake Cheesecake Cups",
+      "desc": "Buttery biscuit base, creamy vanilla filling, zero oven. Individual cups that look like you bought them.",
+      "time": "15 min + chilling",
+      "serves": "6 cups",
+      "protein": "6 g protein",
+      "ingredients": [
+        "150 g digestive biscuits or graham crackers, crushed",
+        "60 g melted butter",
+        "300 g cream cheese, room temperature",
+        "200 ml double cream",
+        "80 g (2/3 cup) icing sugar",
+        "1 tsp vanilla",
+        "1 tbsp lemon juice",
+        "Berries, to top"
+      ],
+      "steps": [
+        "Mix the crumbs with the melted butter and press into the bottom of 6 glasses or jars.",
+        "Beat the cream cheese, icing sugar, vanilla and lemon juice until smooth.",
+        "Whip the cream to soft peaks and fold it through the cheese mixture.",
+        "Spoon over the bases and smooth the tops.",
+        "Chill at least 3 hours (overnight is best). Top with berries to serve."
+      ],
+      "tip": "Room-temperature cream cheese is the whole trick — cold cheese makes lumpy filling.",
+      "img": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "chocolate-mug-cake",
+      "cat": "desserts",
+      "title": "5-Minute Chocolate Mug Cake",
+      "desc": "A warm, fudgy chocolate cake for one, made in a mug in the microwave. Emergency dessert, solved.",
+      "time": "5 min",
+      "serves": "1",
+      "protein": "7 g protein",
+      "ingredients": [
+        "4 tbsp flour",
+        "2 tbsp cocoa powder",
+        "2 tbsp sugar",
+        "1/4 tsp baking powder",
+        "3 tbsp milk",
+        "2 tbsp melted butter or oil",
+        "1/4 tsp vanilla",
+        "1 tbsp chocolate chips (optional)",
+        "Pinch of salt"
+      ],
+      "steps": [
+        "In a large microwave-safe mug, whisk the flour, cocoa, sugar, baking powder and salt.",
+        "Stir in the milk, melted butter and vanilla until just combined. Fold in the chocolate chips.",
+        "Microwave on high for 60–90 seconds, until the top looks just set but still slightly glossy.",
+        "Rest 1 minute — it keeps cooking and it's lava-hot.",
+        "Eat straight from the mug, ideally with a scoop of ice cream."
+      ],
+      "tip": "Every microwave is different: start at 60 seconds. A slightly underdone centre is fudgy; overdone is rubber.",
+      "img": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "berry-yogurt-parfait",
+      "cat": "desserts",
+      "title": "Berry Yogurt Parfait",
+      "desc": "Layers of creamy yogurt, crunchy granola and juicy berries in a glass. Five minutes, no cooking, looks stunning.",
+      "time": "5 min",
+      "serves": "2",
+      "protein": "12 g protein",
+      "ingredients": [
+        "300 g Greek yogurt",
+        "150 g mixed berries (strawberries, blueberries, raspberries)",
+        "100 g granola",
+        "2 tbsp honey",
+        "Fresh mint leaves (optional)"
+      ],
+      "steps": [
+        "Stir the honey through the yogurt.",
+        "Slice the larger berries; keep a few whole for the top.",
+        "In two glasses, layer: yogurt, granola, berries. Repeat until the glasses are full.",
+        "Finish with the prettiest berries and a mint leaf.",
+        "Serve immediately so the granola stays crunchy."
+      ],
+      "tip": "Assemble at the table, not ahead — granola goes soft within 20 minutes against the yogurt.",
+      "img": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1200&q=80"
+    }
+  ]
+}

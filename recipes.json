@@ -135,7 +135,7 @@
         "Finish with the rest of the lime juice and an extra pinch of salt."
       ],
       "tip": "Add a spoon of Greek yogurt on top — tastes like sour cream, adds even more protein.",
-      "img": "https://images.unsplash.com/photo-1566740933430-b5e70b06d2d5?auto=format&fit=crop&w=1200&q=80"
+      "img": "https://images.pexels.com/photos/9258726/pexels-photo-9258726.jpeg?auto=compress&cs=tinysrgb&w=1200"
     },
     {
       "id": "greek-yogurt-chicken-salad",
@@ -163,7 +163,7 @@
         "Serve in lettuce cups, on toast, or straight from the bowl."
       ],
       "tip": "Rotisserie chicken makes this a true 15-minute, no-cooking recipe.",
-      "img": "https://images.unsplash.com/photo-1754652327590-634bfebc7cf0?auto=format&fit=crop&w=1200&q=80"
+      "img": "https://www.wellplated.com/wp-content/uploads/2017/04/Healthy-Greek-Yogurt-Chicken-Salad.jpg"
     },
     {
       "id": "protein-egg-muffins",
@@ -190,7 +190,7 @@
         "Bake 18–20 minutes until set and lightly golden. Cool 5 minutes before removing."
       ],
       "tip": "They keep 4 days in the fridge and reheat in 30 seconds in the microwave.",
-      "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80"
+      "img": "https://live.staticflickr.com/4133/5175926936_9e621b4c9b_b.jpg"
     },
     {
       "id": "beef-broccoli",
@@ -334,7 +334,7 @@
         "Bake at 200°C (400°F) for 15–18 minutes until golden and bubbling. Scatter parsley and serve."
       ],
       "tip": "A handful of frozen peas thrown in with the tuna adds colour and nobody ever complains.",
-      "img": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=1200&q=80"
+      "img": "https://live.staticflickr.com/4836/32443291368_b60bc99414_b.jpg"
     },
     {
       "id": "lemon-garlic-butter-chicken",
@@ -362,7 +362,7 @@
         "Scatter with parsley and serve with rice, pasta or crusty bread to catch the sauce."
       ],
       "tip": "Slicing the breasts in half makes them cook evenly and fast — no dry edges, no raw middle.",
-      "img": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1200&q=80"
+      "img": "https://www.joyfulhealthyeats.com/wp-content/uploads/2023/03/Lemon-Butter-Chicken-with-Lemon-Butter-Sauce-32-Joyful-Healthy-Eats-021323.jpg"
     },
     {
       "id": "chicken-stir-fry-15",
@@ -419,7 +419,7 @@
         "Serve immediately with bread to mop up every drop of butter."
       ],
       "tip": "Shrimp are done the second they turn pink and form a C. An O shape means overcooked.",
-      "img": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=1200&q=80"
+      "img": "https://images.pexels.com/photos/16273763/pexels-photo-16273763.jpeg?auto=compress&cs=tinysrgb&w=1200"
     },
     {
       "id": "quick-beef-tacos",
@@ -565,7 +565,7 @@
         "Finish with parmesan and parsley. Fridge up to 4 days; reheat 2–3 minutes (the zoodles soften as they warm)."
       ],
       "tip": "Don't salt the zoodles ahead — they release water. Season only when you eat.",
-      "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=1200&q=80"
+      "img": "https://healthyfitnessmeals.com/wp-content/uploads/2020/04/turkey-meatballs-with-zucchini-noodles-4.jpg"
     },
     {
       "id": "berry-overnight-oats",
@@ -645,7 +645,7 @@
         "Chill at least 3 hours (overnight is best). Top with berries to serve."
       ],
       "tip": "Room-temperature cream cheese is the whole trick — cold cheese makes lumpy filling.",
-      "img": "https://images.unsplash.com/photo-1676300185983-d5f242babe34?auto=format&fit=crop&w=1200&q=80"
+      "img": "https://images.pexels.com/photos/33245833/pexels-photo-33245833.jpeg?auto=compress&cs=tinysrgb&w=1200"
     },
     {
       "id": "chocolate-mug-cake",
@@ -759,6 +759,438 @@
       ],
       "tip": "The starchy pasta water is what makes the sauce cling — don't skip it.",
       "img": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "air-fryer-chicken-breast",
+      "cat": "airfryer",
+      "title": "Air Fryer Chicken Breast",
+      "desc": "Golden outside, juicy inside — the air fryer makes the perfect chicken breast in 20 minutes flat.",
+      "time": "20 min",
+      "serves": "4",
+      "protein": "31 g protein",
+      "ingredients": [
+        "4 boneless chicken breasts (about 600 g)",
+        "1 tbsp olive oil",
+        "1 tsp garlic powder",
+        "1 tsp paprika",
+        "1/2 tsp onion powder",
+        "1/2 tsp salt",
+        "1/4 tsp black pepper",
+        "1 lemon, cut into wedges"
+      ],
+      "steps": [
+        "Pat the chicken breasts dry and rub all over with olive oil, garlic powder, paprika, onion powder, salt and pepper.",
+        "Preheat the air fryer to 190°C (375°F) for 3 minutes.",
+        "Place the breasts in a single layer and cook for 10 minutes.",
+        "Flip and cook 8–10 minutes more, until golden and the inside reaches 74°C (165°F).",
+        "Rest 5 minutes before slicing, and serve with lemon wedges."
+      ],
+      "tip": "Pound the thick end flat so the breast cooks evenly and never dries out.",
+      "img": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "creamy-tomato-pasta",
+      "cat": "pasta",
+      "title": "One-Pan Creamy Tomato Pasta",
+      "desc": "One pan, 25 minutes — silky tomato cream sauce hugging every strand of pasta.",
+      "time": "25 min",
+      "serves": "4",
+      "protein": "18 g protein",
+      "ingredients": [
+        "350 g penne pasta",
+        "1 tbsp olive oil",
+        "3 garlic cloves, minced",
+        "400 g canned chopped tomatoes",
+        "120 ml heavy cream",
+        "50 g grated parmesan",
+        "1 tsp Italian seasoning",
+        "Salt and black pepper, to taste",
+        "Fresh basil, to serve"
+      ],
+      "steps": [
+        "Cook the penne in salted water until al dente, then drain, saving a cup of pasta water.",
+        "Heat the olive oil in a large pan and cook the garlic for 30 seconds.",
+        "Add the tomatoes and Italian seasoning and simmer for 8 minutes.",
+        "Stir in the cream and parmesan until the sauce turns silky.",
+        "Toss the pasta through the sauce, loosening with pasta water if needed.",
+        "Serve with extra parmesan and torn basil."
+      ],
+      "tip": "Save a cup of pasta water — a splash loosens the sauce to silky perfection.",
+      "img": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "creamy-hoisin-noodles",
+      "cat": "pasta",
+      "title": "Creamy Hoisin Noodles",
+      "desc": "Sticky, glossy, sweet-savory noodles that taste like your favourite takeout — ready in 15 minutes.",
+      "time": "15 min",
+      "serves": "4",
+      "protein": "22 g protein",
+      "ingredients": [
+        "250 g egg noodles",
+        "300 g chicken breast, sliced thin",
+        "3 tbsp hoisin sauce",
+        "2 tbsp soy sauce",
+        "1 tbsp sesame oil",
+        "2 garlic cloves, minced",
+        "1 tsp grated fresh ginger",
+        "2 spring onions, sliced",
+        "1 tsp sesame seeds",
+        "1 tbsp cooking oil"
+      ],
+      "steps": [
+        "Cook the noodles according to the packet, then drain, saving a splash of the water.",
+        "Sear the chicken in the hot oil for 3–4 minutes until golden, then set aside.",
+        "Cook the garlic and ginger for 30 seconds until fragrant.",
+        "Add the hoisin, soy sauce, sesame oil and a splash of noodle water.",
+        "Toss the noodles and chicken through the glossy sauce for 1 minute.",
+        "Serve topped with spring onions and sesame seeds."
+      ],
+      "tip": "Don't overcook the noodles — they finish cooking in the sauce and stay springy.",
+      "img": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "salt-pepper-chicken",
+      "cat": "airfryer",
+      "title": "Salt & Pepper Chicken",
+      "desc": "Crispy, salty, peppery chicken tossed with peppers and onions — the takeout classic, made lighter in the air fryer.",
+      "time": "25 min",
+      "serves": "4",
+      "protein": "28 g protein",
+      "ingredients": [
+        "600 g boneless chicken thighs, cut into bite-size pieces",
+        "3 tbsp cornstarch",
+        "1 tsp salt",
+        "1 tsp black pepper",
+        "1/2 tsp five-spice powder",
+        "1 red pepper, sliced",
+        "1 green pepper, sliced",
+        "1 onion, sliced",
+        "2 spring onions, sliced",
+        "Oil spray"
+      ],
+      "steps": [
+        "Toss the chicken in cornstarch, salt, pepper and five-spice until evenly coated.",
+        "Spray the air fryer basket with oil and cook the chicken at 190°C (375°F) for 14–16 minutes, shaking halfway.",
+        "Stir-fry the peppers and onion in a hot pan for 2 minutes.",
+        "Toss the crispy chicken through the peppers and onions.",
+        "Finish with spring onions and serve hot."
+      ],
+      "tip": "Cornstarch is the crunch secret — shake off the excess so the coating stays light.",
+      "img": "https://images.pexels.com/photos/29631426/pexels-photo-29631426/free-photo-of-delicious-indo-chinese-chicken-manchurian-dish.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "id": "korean-popcorn-chicken",
+      "cat": "protein",
+      "title": "High Protein Spicy Korean Popcorn Chicken",
+      "desc": "Bite-size, extra-crispy chicken coated in a sticky sweet-spicy gochujang glaze. Dangerously snackable.",
+      "time": "30 min",
+      "serves": "4",
+      "protein": "32 g protein",
+      "ingredients": [
+        "600 g boneless chicken thighs, cut into bite-size pieces",
+        "1/2 cup cornstarch",
+        "1 egg, beaten",
+        "1 tsp garlic powder",
+        "Salt, to taste",
+        "3 tbsp gochujang",
+        "2 tbsp honey",
+        "1 tbsp soy sauce",
+        "1 tbsp rice vinegar",
+        "1 tsp sesame seeds",
+        "Oil, for frying"
+      ],
+      "steps": [
+        "Season the chicken with garlic powder and salt, dip in egg, then coat in cornstarch.",
+        "Fry in hot oil for 4–5 minutes until deep golden and crisp, then drain.",
+        "Whisk the gochujang, honey, soy sauce and rice vinegar together.",
+        "Warm the glaze in a pan for 1 minute until bubbling.",
+        "Toss the crispy chicken through the glaze until every piece shines.",
+        "Sprinkle with sesame seeds and serve right away."
+      ],
+      "tip": "Fry in two batches — crowded chicken steams and loses its crunch.",
+      "img": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "honey-garlic-salmon-bites",
+      "cat": "protein",
+      "title": "Honey Garlic Salmon Bites",
+      "desc": "Caramelized salmon bites in a sticky honey-garlic glaze — 15 minutes, one pan, zero leftovers.",
+      "time": "15 min",
+      "serves": "4",
+      "protein": "34 g protein",
+      "ingredients": [
+        "600 g salmon fillet, skin removed, cut into cubes",
+        "3 tbsp honey",
+        "3 garlic cloves, minced",
+        "2 tbsp soy sauce",
+        "1 tbsp olive oil",
+        "1 tsp sesame seeds",
+        "2 spring onions, sliced",
+        "Salt and black pepper, to taste"
+      ],
+      "steps": [
+        "Season the salmon cubes with salt and pepper.",
+        "Sear in hot olive oil for 2 minutes per side until golden.",
+        "Add the garlic and cook for 30 seconds.",
+        "Pour in the honey and soy sauce and simmer for 2 minutes until the glaze turns sticky.",
+        "Toss to coat every bite in the glaze.",
+        "Garnish with sesame seeds and spring onions."
+      ],
+      "tip": "Don't move the salmon for the first 2 minutes — that's how you get the golden crust.",
+      "img": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "buffalo-chicken-pasta",
+      "cat": "pasta",
+      "title": "High Protein Buffalo Chicken Pasta",
+      "desc": "Creamy, cheesy, fiery — buffalo chicken folded through silky pasta. Pure comfort in one pot.",
+      "time": "30 min",
+      "serves": "4",
+      "protein": "30 g protein",
+      "ingredients": [
+        "350 g penne pasta",
+        "400 g chicken breast",
+        "80 ml buffalo sauce",
+        "120 ml heavy cream",
+        "100 g cream cheese",
+        "80 g shredded cheddar",
+        "2 garlic cloves, minced",
+        "1 tbsp butter",
+        "Salt and black pepper, to taste",
+        "Ranch drizzle, to serve (optional)"
+      ],
+      "steps": [
+        "Cook the penne until al dente, then drain.",
+        "Cook the chicken breast through, then shred it with two forks.",
+        "Melt the butter and cook the garlic for 30 seconds.",
+        "Add the cream, cream cheese and cheddar, stirring until smooth.",
+        "Stir in the buffalo sauce, then fold in the chicken and pasta.",
+        "Serve hot with a drizzle of ranch if you like."
+      ],
+      "tip": "Add the buffalo sauce off the heat if you want it milder — heat makes the spice sharper.",
+      "img": "https://images.pexels.com/photos/23021490/pexels-photo-23021490/free-photo-of-pasta-with-meat-under-sauce.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "id": "spicy-vodka-pasta",
+      "cat": "pasta",
+      "title": "Spicy Vodka Pasta with Chicken",
+      "desc": "The viral classic — silky tomato-vodka sauce with a kick, wrapped around penne and plenty of parmesan.",
+      "time": "25 min",
+      "serves": "4",
+      "protein": "20 g protein",
+      "ingredients": [
+        "350 g penne pasta",
+        "400 g chicken breast, sliced",
+        "2 tbsp olive oil",
+        "3 garlic cloves, minced",
+        "1 shallot, diced",
+        "60 ml vodka",
+        "400 g tomato passata",
+        "120 ml heavy cream",
+        "1 tsp chili flakes",
+        "50 g grated parmesan",
+        "Salt, to taste",
+        "Fresh basil, to serve"
+      ],
+      "steps": [
+        "Cook the penne until al dente, then drain, saving a cup of pasta water.",
+        "Sear the chicken in olive oil until golden, then set aside.",
+        "Cook the shallot and garlic for 2 minutes until soft.",
+        "Add the vodka and let it bubble for 1 minute.",
+        "Pour in the passata and chili flakes and simmer for 8 minutes.",
+        "Stir in the cream, then add the chicken and pasta and toss to coat.",
+        "Serve with parmesan and fresh basil."
+      ],
+      "tip": "The vodka cooks off completely — it just makes the tomatoes taste richer.",
+      "img": "https://images.unsplash.com/photo-1626844131082-256783844137?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "marry-me-chicken",
+      "cat": "protein",
+      "title": "Marry Me Chicken",
+      "desc": "Seared chicken in a creamy sun-dried tomato sauce so good it earned its name. One pan, 30 minutes.",
+      "time": "30 min",
+      "serves": "4",
+      "protein": "33 g protein",
+      "ingredients": [
+        "4 boneless chicken breasts",
+        "2 tbsp olive oil",
+        "3 garlic cloves, minced",
+        "1/2 cup sun-dried tomatoes, sliced",
+        "1 tsp Italian seasoning",
+        "1 cup heavy cream",
+        "1/2 cup chicken broth",
+        "1/2 cup grated parmesan",
+        "1 cup baby spinach",
+        "Salt and black pepper, to taste",
+        "Fresh basil, to serve"
+      ],
+      "steps": [
+        "Season the chicken with salt and pepper and sear in olive oil for 5 minutes per side until golden, then set aside.",
+        "Cook the garlic and sun-dried tomatoes for 1 minute.",
+        "Pour in the broth and cream, add the parmesan and Italian seasoning, and simmer for 3 minutes.",
+        "Wilt the spinach into the sauce.",
+        "Return the chicken to the pan and simmer for 5 minutes until cooked through.",
+        "Garnish with fresh basil and serve."
+      ],
+      "tip": "Use oil-packed sun-dried tomatoes — they bring way more flavour than the dry ones.",
+      "img": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "garlic-butter-steak-bites",
+      "cat": "protein",
+      "title": "Garlic Butter Steak Bites",
+      "desc": "Seared steak cubes bathed in garlic butter — the fastest way to make a weeknight feel fancy.",
+      "time": "15 min",
+      "serves": "4",
+      "protein": "35 g protein",
+      "ingredients": [
+        "600 g sirloin steak, cut into cubes",
+        "3 tbsp butter",
+        "4 garlic cloves, minced",
+        "1 tsp fresh rosemary, chopped (or thyme)",
+        "Salt and black pepper, to taste",
+        "1 tbsp olive oil",
+        "Chopped parsley, to serve"
+      ],
+      "steps": [
+        "Pat the steak cubes completely dry and season generously with salt and pepper.",
+        "Sear in very hot olive oil for about 2 minutes per side until deeply browned.",
+        "Lower the heat, add the butter, garlic and rosemary.",
+        "Baste the bites in the foaming garlic butter for 1 minute.",
+        "Rest for 2 minutes, then shower with parsley and serve."
+      ],
+      "tip": "Pat the steak bone-dry before searing — moisture is the enemy of a good crust.",
+      "img": "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "tuscan-chicken-meal-prep",
+      "cat": "mealprep",
+      "title": "Creamy Tuscan Chicken Meal Prep",
+      "desc": "Creamy Tuscan chicken with spinach and sun-dried tomatoes — cook once, eat all week.",
+      "time": "35 min",
+      "serves": "4",
+      "protein": "32 g protein",
+      "ingredients": [
+        "4 boneless chicken breasts",
+        "2 tbsp olive oil",
+        "3 garlic cloves, minced",
+        "1/2 cup sun-dried tomatoes, sliced",
+        "1 cup heavy cream",
+        "1/2 cup chicken broth",
+        "1/2 cup grated parmesan",
+        "2 cups baby spinach",
+        "1 tsp Italian seasoning",
+        "Salt and black pepper, to taste",
+        "4 cups cooked rice, to serve"
+      ],
+      "steps": [
+        "Season the chicken and sear in olive oil for 5 minutes per side until golden, then set aside.",
+        "Cook the garlic and sun-dried tomatoes for 1 minute.",
+        "Add the broth, cream, parmesan and Italian seasoning and simmer for 3 minutes.",
+        "Wilt the spinach into the sauce.",
+        "Return the chicken and cook for 5 minutes until cooked through and coated.",
+        "Divide into containers with rice and refrigerate."
+      ],
+      "tip": "Keeps 4 days in the fridge — reheat gently with a splash of cream so the sauce stays silky.",
+      "img": "https://images.pexels.com/photos/18058366/pexels-photo-18058366/free-photo-of-dinner-served-on-a-plate-in-a-restaurant.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "id": "teriyaki-chicken-rice-bowls",
+      "cat": "mealprep",
+      "title": "High Protein Teriyaki Chicken Rice Bowls",
+      "desc": "Sticky-sweet teriyaki chicken over fluffy rice — the meal-prep bowl that never gets boring.",
+      "time": "25 min",
+      "serves": "4",
+      "protein": "30 g protein",
+      "ingredients": [
+        "600 g chicken thighs, boneless",
+        "1/3 cup soy sauce",
+        "3 tbsp honey",
+        "2 tbsp mirin (or rice vinegar + 1 tsp sugar)",
+        "2 garlic cloves, minced",
+        "1 tsp grated fresh ginger",
+        "1 tbsp sesame oil",
+        "4 cups cooked rice",
+        "2 spring onions, sliced",
+        "1 tsp sesame seeds",
+        "Steamed broccoli, to serve (optional)"
+      ],
+      "steps": [
+        "Whisk the soy sauce, honey, mirin, garlic, ginger and sesame oil together.",
+        "Sear the chicken thighs for 5 minutes per side until golden.",
+        "Pour the sauce over the chicken and simmer for 5 minutes until thick and glossy.",
+        "Slice the chicken and spoon the extra glaze over the top.",
+        "Build the bowls with rice, chicken and broccoli.",
+        "Garnish with spring onions and sesame seeds."
+      ],
+      "tip": "Let the sauce reduce until it coats a spoon — that's the sticky glaze that makes the bowl.",
+      "img": "https://images.unsplash.com/photo-1609183480237-ccbb2d7c5772?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "cajun-chicken-pasta",
+      "cat": "pasta",
+      "title": "Creamy Cajun Chicken Pasta",
+      "desc": "Bold, smoky, creamy — Cajun-spiced chicken tossed through silky pasta with peppers. Weeknight comfort with a kick.",
+      "time": "30 min",
+      "serves": "4",
+      "protein": "29 g protein",
+      "ingredients": [
+        "350 g penne pasta",
+        "400 g chicken breast, sliced",
+        "2 tbsp Cajun seasoning",
+        "2 tbsp olive oil",
+        "1 red pepper, sliced",
+        "1 onion, sliced",
+        "3 garlic cloves, minced",
+        "1 cup heavy cream",
+        "1/2 cup chicken broth",
+        "50 g grated parmesan",
+        "Salt, to taste",
+        "Chopped parsley, to serve"
+      ],
+      "steps": [
+        "Cook the penne until al dente, then drain.",
+        "Coat the chicken in Cajun seasoning and sear in olive oil until golden, then set aside.",
+        "Sauté the peppers and onion for 3 minutes until softened.",
+        "Add the garlic and cook for 30 seconds.",
+        "Pour in the cream and broth and simmer for 3 minutes.",
+        "Stir in the parmesan, then toss the pasta and chicken through the sauce.",
+        "Serve with chopped parsley."
+      ],
+      "tip": "Toast the Cajun seasoning on the chicken in the hot pan for 30 seconds — it wakes up all the spices.",
+      "img": "https://images.pexels.com/photos/13294537/pexels-photo-13294537.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    },
+    {
+      "id": "honey-garlic-chicken",
+      "cat": "quick15",
+      "title": "15-Minute Honey Garlic Chicken",
+      "desc": "Sticky honey-garlic chicken, on the table in 15 minutes — sweet, savory, and gone in seconds.",
+      "time": "15 min",
+      "serves": "4",
+      "protein": "29 g protein",
+      "ingredients": [
+        "600 g chicken thighs, boneless",
+        "3 tbsp honey",
+        "4 garlic cloves, minced",
+        "2 tbsp soy sauce",
+        "1 tbsp apple cider vinegar",
+        "1 tsp sesame oil",
+        "1 tbsp olive oil",
+        "Salt and black pepper, to taste",
+        "Sesame seeds and sliced spring onions, to serve"
+      ],
+      "steps": [
+        "Season the chicken thighs with salt and pepper.",
+        "Sear in hot olive oil for 4–5 minutes per side until golden and cooked through.",
+        "Mix the honey, soy sauce, vinegar, sesame oil and garlic.",
+        "Pour the sauce over the chicken and simmer for 2–3 minutes until sticky and glossy.",
+        "Spoon the glaze over every piece.",
+        "Garnish with sesame seeds and spring onions."
+      ],
+      "tip": "Keep the heat medium once the honey goes in — high heat burns it bitter.",
+      "img": "https://images.pexels.com/photos/37107097/pexels-photo-37107097/free-photo-of-crispy-honey-chicken-on-white-plate.jpeg?auto=compress&cs=tinysrgb&w=1200"
     }
   ]
 }

@@ -2127,5 +2127,31 @@ footer.site{margin-top:72px;padding:48px 0 56px}
         }
       });
     </script>
+    <script>
+      // GoatCounter ebook click tracking: one event per Payhip link click.
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest && event.target.closest('a[href="https://payhip.com/b/AYLvB"]');
+        if (!link) return;
+        var source = link.closest('.cookbook-promo') ? 'recipe' : (link.closest('.books') ? 'homepage' : 'site');
+        var kind = link.classList.contains('book-cta') ? 'button' : 'cover';
+        var sent = false;
+        function sendEbookClick() {
+          if (sent || !window.goatcounter || !window.goatcounter.count) return sent;
+          window.goatcounter.count({
+            path: 'click-ebook-' + source + '-' + kind,
+            title: 'Ebook click - ' + source + ' ' + kind + ' - ' + (location.hash || '#home'),
+            event: true
+          });
+          sent = true;
+          return true;
+        }
+        if (!sendEbookClick()) {
+          var tries = 0;
+          var timer = setInterval(function () {
+            if (sendEbookClick() || ++tries >= 20) clearInterval(timer);
+          }, 100);
+        }
+      });
+    </script>
   <script>(function(){var b=document.querySelector(".books");if(!b)return;if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches){b.classList.add("cb-in");return}var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){b.classList.add("cb-in");o.disconnect()}},{threshold:.18});o.observe(b)})();</script></body>
 </html>

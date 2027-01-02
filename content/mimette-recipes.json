@@ -22653,5 +22653,284 @@
   "trending": true,
   "quickDinner": true,
   "equipmentNote": "Kitchen scissors, small pan, pastry brush, lined baking tray and oven broiler."
+ },
+ {
+  "slug": "turkey-taco-bowl",
+  "title": "Turkey Taco Bowl Ready in 30 Minutes",
+  "shortDescription": "A healthy turkey taco bowl with saucy seasoned ground turkey, black beans, corn, melted cheese and fresh toppings over rice. An easy high-protein dinner ready in 30 minutes.",
+  "editorialIntro": "This Turkey Taco Bowl brings all the flavour of taco night into one generous, colourful bowl. Lean ground turkey is browned until golden, seasoned with taco spices, then simmered with black beans, sweet corn and tomatoes until glossy and saucy. Spooned over warm rice and finished with melted cheese, cool sour cream, guacamole, crunchy red onion, tomatoes, olives, jalapeño, cilantro and lime, every bite is warm, fresh, creamy and satisfying. It is a healthy dinner idea, a family-friendly weeknight meal and a brilliant meal-prep recipe because the turkey mixture reheats beautifully.",
+  "image": "https://cdn.jsdelivr.net/gh/Alvarado509/thespeedyspoon@main/content/images/turkey-taco-bowl.jpg",
+  "imageAlt": "Turkey taco bowl with seasoned ground turkey, black beans, corn, melted cheese, sour cream, guacamole, tomatoes, red onion, olives, jalapeño, cilantro and lime",
+  "aspect": "landscape",
+  "primaryCategory": "healthy-dinner",
+  "categories": [
+   "healthy-dinner",
+   "easy-dinner-ideas",
+   "quick-dinners",
+   "high-protein",
+   "one-pan-meals",
+   "bean-recipes"
+  ],
+  "dietaryTags": [],
+  "prepTimeMinutes": 10,
+  "cookTimeMinutes": 20,
+  "totalTimeMinutes": 30,
+  "servings": 4,
+  "difficulty": "Easy",
+  "proteinGrams": 38,
+  "publishedDate": "2027-01-02",
+  "updatedDate": "2027-01-02",
+  "author": "Mimette",
+  "keywords": [
+   "turkey taco bowl",
+   "healthy dinner recipes",
+   "ground turkey recipes",
+   "easy dinner ideas",
+   "high protein dinner",
+   "taco bowl recipe",
+   "healthy taco bowl",
+   "weeknight dinner",
+   "meal prep bowls",
+   "black bean recipes"
+  ],
+  "ingredients": [
+   {
+    "id": "turkey-taco-bowl-ing-1",
+    "amount": 1,
+    "unit": "tbsp",
+    "name": "olive oil"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-2",
+    "amount": 1,
+    "unit": "lb",
+    "name": "lean ground turkey"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-3",
+    "amount": 1,
+    "unit": "",
+    "name": "small yellow onion, finely diced"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-4",
+    "amount": 3,
+    "unit": "",
+    "name": "garlic cloves, minced"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-5",
+    "amount": 2,
+    "unit": "tbsp",
+    "name": "taco seasoning"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-6",
+    "amount": 1,
+    "unit": "tsp",
+    "name": "smoked paprika"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-7",
+    "amount": 1,
+    "unit": "tsp",
+    "name": "ground cumin"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-8",
+    "amount": 0.75,
+    "unit": "tsp",
+    "name": "fine salt, plus more to taste"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-9",
+    "amount": 0.5,
+    "unit": "tsp",
+    "name": "black pepper"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-10",
+    "amount": 1,
+    "unit": "",
+    "name": "can (400 g) black beans, drained and rinsed"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-11",
+    "amount": 1,
+    "unit": "cup",
+    "name": "sweet corn, drained if canned"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-12",
+    "amount": 1,
+    "unit": "cup",
+    "name": "diced tomatoes or mild salsa"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-13",
+    "amount": 120,
+    "unit": "ml",
+    "name": "chicken stock or water"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-14",
+    "amount": 1,
+    "unit": "tbsp",
+    "name": "tomato paste"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-15",
+    "amount": 1,
+    "unit": "cup",
+    "name": "shredded Mexican cheese blend or cheddar"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-16",
+    "amount": 2,
+    "unit": "cups",
+    "name": "cooked brown rice, white rice or cauliflower rice, warm"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-17",
+    "amount": 0.5,
+    "unit": "",
+    "name": "small red onion, finely diced"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-18",
+    "amount": 1,
+    "unit": "cup",
+    "name": "fresh diced tomatoes"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-19",
+    "amount": 0.5,
+    "unit": "cup",
+    "name": "sour cream or Greek yogurt"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-20",
+    "amount": 0.5,
+    "unit": "cup",
+    "name": "guacamole"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-21",
+    "amount": 0.25,
+    "unit": "cup",
+    "name": "sliced black olives"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-22",
+    "amount": 1,
+    "unit": "",
+    "name": "jalapeño, thinly sliced, optional"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-23",
+    "amount": 0.25,
+    "unit": "cup",
+    "name": "chopped fresh cilantro"
+   },
+   {
+    "id": "turkey-taco-bowl-ing-24",
+    "amount": 1,
+    "unit": "",
+    "name": "lime, cut into wedges"
+   }
+  ],
+  "substitutions": [
+   {
+    "ingredient": "Ground turkey",
+    "alternative": "Ground chicken, lean ground beef or plant-based mince",
+    "note": "Beef is richer; drain excess fat before adding the beans and corn."
+   },
+   {
+    "ingredient": "Brown rice",
+    "alternative": "White rice, quinoa, cauliflower rice or shredded lettuce",
+    "note": "Cauliflower rice or lettuce makes a lighter, lower-carb bowl."
+   },
+   {
+    "ingredient": "Black beans",
+    "alternative": "Pinto beans, kidney beans or chickpeas",
+    "note": "Rinse canned beans well so the sauce stays glossy, not starchy."
+   },
+   {
+    "ingredient": "Sour cream",
+    "alternative": "Plain Greek yogurt",
+    "note": "Greek yogurt adds extra protein with the same cool, creamy finish."
+   }
+  ],
+  "instructions": [
+   {
+    "step": 1,
+    "title": "Step 1: Prepare everything first",
+    "body": "Drain and rinse the black beans in a colander until the water runs mostly clear, then shake off the excess liquid. Drain the corn if canned. Finely dice the yellow onion and red onion, mince the garlic, dice the fresh tomatoes, slice the jalapeño and olives, chop the cilantro and cut the lime into wedges. Having the toppings ready means the hot turkey mixture can be served the moment the cheese melts."
+   },
+   {
+    "step": 2,
+    "title": "Step 2: Brown the turkey properly",
+    "body": "Heat the olive oil in a large deep skillet over medium-high heat until it shimmers. Add the ground turkey in one layer and leave it undisturbed for 2 minutes so the underside turns golden instead of steaming. Break it into small crumbles with a wooden spoon and cook for 5 to 6 minutes total, stirring occasionally, until no pink remains and some edges are lightly browned."
+   },
+   {
+    "step": 3,
+    "title": "Step 3: Add onion, garlic and spices",
+    "body": "Lower the heat to medium. Add the diced yellow onion and cook for 3 minutes, stirring, until soft and translucent. Add the garlic, taco seasoning, smoked paprika, cumin, salt and black pepper. Stir constantly for 30 to 45 seconds until the spices coat every crumble and smell warm and toasty; do not let the garlic brown or it will taste bitter."
+   },
+   {
+    "step": 4,
+    "title": "Step 4: Make it saucy",
+    "body": "Stir in the tomato paste and cook for 1 minute, pressing it into the turkey, until it darkens slightly. Pour in the diced tomatoes or salsa and the stock, scraping the bottom of the pan with your spoon to lift all the browned flavour. The mixture should look loose and glossy at this stage."
+   },
+   {
+    "step": 5,
+    "title": "Step 5: Add beans and corn, then simmer",
+    "body": "Fold in the black beans and corn gently so the beans stay whole. Bring everything to a lively simmer, then cook uncovered for 6 to 8 minutes, stirring occasionally, until the sauce thickens enough to coat the turkey and a spoon leaves a brief trail across the pan. Taste and add more salt, pepper or taco seasoning if needed."
+   },
+   {
+    "step": 6,
+    "title": "Step 6: Melt the cheese",
+    "body": "Smooth the surface of the turkey mixture with the back of the spoon. Sprinkle the shredded cheese evenly over the top, cover the skillet with a lid and cook on low heat for 2 to 3 minutes, until the cheese is completely melted, glossy and bubbling at the edges. Remove the lid carefully so condensation does not drip onto the cheese."
+   },
+   {
+    "step": 7,
+    "title": "Step 7: Build the bowls and serve",
+    "body": "Divide the warm rice between four bowls. Spoon the cheesy turkey, bean and corn mixture generously over the rice. Finish each bowl in sections with diced tomatoes, red onion, black olives, jalapeño, a dollop of sour cream, a spoonful of guacamole, fresh cilantro and a lime wedge. Squeeze the lime over everything just before eating and serve immediately while the cheese is still melty."
+   }
+  ],
+  "cookingTips": [
+   "Let the turkey sit undisturbed at first so it browns instead of steaming; browned edges mean much more flavour.",
+   "Rinse canned beans and drain corn well so the sauce thickens instead of turning watery.",
+   "Simmer uncovered until glossy; if it is still loose, give it 2 more minutes rather than adding more liquid.",
+   "Add fresh toppings only at serving so the tomatoes, onion and cilantro stay bright and crunchy.",
+   "For meal prep, store the turkey mixture and rice together and keep sour cream, guacamole and fresh toppings separate."
+  ],
+  "storageAndReheating": "Store the cooled turkey mixture and rice in airtight containers in the fridge for up to 4 days, keeping sour cream, guacamole, tomatoes, onion and cilantro separate. Reheat the turkey and rice in a covered skillet over medium-low heat with a splash of water for 5 to 7 minutes, or in the microwave for 2 to 3 minutes, stirring halfway, until steaming hot. Add fresh toppings after reheating. The turkey mixture alone freezes well for up to 2 months; thaw overnight in the fridge before reheating.",
+  "faqs": [
+   {
+    "question": "Is a turkey taco bowl healthy?",
+    "answer": "Yes. Lean ground turkey, black beans, corn, tomatoes and rice make a balanced, high-protein bowl with fibre and fresh toppings. Use Greek yogurt instead of sour cream and cauliflower rice for a lighter version."
+   },
+   {
+    "question": "Can I make turkey taco bowls for meal prep?",
+    "answer": "Absolutely. Portion the rice and turkey mixture into containers for up to 4 days and pack the cold toppings separately so they stay fresh and crunchy."
+   },
+   {
+    "question": "What rice is best for a taco bowl?",
+    "answer": "Brown rice is hearty and filling, white or cilantro-lime rice is classic, quinoa adds protein, and cauliflower rice keeps the bowl light."
+   },
+   {
+    "question": "How do I make it spicier or milder?",
+    "answer": "For more heat, add chili flakes, hot sauce or extra jalapeño. For a mild family version, use mild taco seasoning, skip the jalapeño and serve hot sauce at the table."
+   }
+  ],
+  "relatedSlugs": [
+   "pizza-beans",
+   "creamy-tuscan-white-bean-soup",
+   "garlic-butter-lobster-tails"
+  ],
+  "trending": true,
+  "quickDinner": true,
+  "equipmentNote": "One large deep skillet with a lid, a colander and four serving bowls."
  }
 ]

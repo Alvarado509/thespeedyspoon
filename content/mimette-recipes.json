@@ -23189,5 +23189,223 @@
     "trending": true,
     "quickDinner": false,
     "equipmentNote": "Large baking tray with parchment, three shallow bowls, tongs; air fryer works too."
+  },
+  {
+    "slug": "cheesy-ground-beef-potato-skillet",
+    "title": "Cheesy Ground Beef Potato Skillet Ready in 30 Minutes",
+    "shortDescription": "Golden potatoes and seasoned ground beef under a blanket of melted cheddar and mozzarella, all in one skillet. An easy family dinner ready in 30 minutes.",
+    "editorialIntro": "This Cheesy Ground Beef Potato Skillet is the kind of one-pan dinner that disappears fast. Golden diced potatoes cook until crisp at the edges, seasoned ground beef adds rich savoury flavour, and a generous layer of cheddar and mozzarella melts into long, glossy cheese pulls. Fresh parsley brightens every bite. It is simple, filling and perfect for busy weeknights, family dinners and anyone who loves classic ground beef recipes with potatoes and cheese.",
+    "image": "https://cdn.jsdelivr.net/gh/Alvarado509/thespeedyspoon@main/content/images/cheesy-ground-beef-potato-skillet.jpg",
+    "imageAlt": "Cheesy ground beef potato skillet with golden diced potatoes, seasoned beef, melted cheddar and mozzarella cheese pull and parsley",
+    "aspect": "landscape",
+    "primaryCategory": "ground-beef",
+    "categories": [
+      "ground-beef",
+      "easy-dinner-ideas",
+      "quick-dinners",
+      "high-protein"
+    ],
+    "dietaryTags": [],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "totalTimeMinutes": 30,
+    "servings": 4,
+    "difficulty": "Easy",
+    "proteinGrams": 32,
+    "publishedDate": "2027-01-02",
+    "updatedDate": "2027-01-02",
+    "author": "Mimette",
+    "keywords": [
+      "ground beef recipes",
+      "cheesy ground beef potato skillet",
+      "ground beef and potatoes",
+      "easy dinner ideas",
+      "one pan ground beef dinner",
+      "cheesy potato skillet",
+      "weeknight dinner",
+      "family dinner recipes"
+    ],
+    "ingredients": [
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-1",
+        "amount": 1,
+        "unit": "lb",
+        "name": "lean ground beef"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-2",
+        "amount": 1.5,
+        "unit": "lb",
+        "name": "Yukon Gold potatoes, diced small"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-3",
+        "amount": 1,
+        "unit": "",
+        "name": "small onion, diced"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-4",
+        "amount": 3,
+        "unit": "",
+        "name": "garlic cloves, minced"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-5",
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "olive oil"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-6",
+        "amount": 1,
+        "unit": "tsp",
+        "name": "smoked paprika"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-7",
+        "amount": 1,
+        "unit": "tsp",
+        "name": "garlic powder"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-8",
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "onion powder"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-9",
+        "amount": 0.75,
+        "unit": "tsp",
+        "name": "fine salt"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-10",
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "black pepper"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-11",
+        "amount": 0.5,
+        "unit": "cup",
+        "name": "beef broth"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-12",
+        "amount": 1,
+        "unit": "cup",
+        "name": "shredded cheddar"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-13",
+        "amount": 1,
+        "unit": "cup",
+        "name": "shredded mozzarella"
+      },
+      {
+        "id": "cheesy-ground-beef-potato-skillet-ing-14",
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "chopped fresh parsley"
+      }
+    ],
+    "substitutions": [
+      {
+        "ingredient": "Ground beef",
+        "alternative": "Ground turkey or chicken",
+        "note": ""
+      },
+      {
+        "ingredient": "Yukon Gold potatoes",
+        "alternative": "Russet or red potatoes",
+        "note": ""
+      },
+      {
+        "ingredient": "Cheddar and mozzarella",
+        "alternative": "Monterey Jack or pepper jack",
+        "note": ""
+      },
+      {
+        "ingredient": "Beef broth",
+        "alternative": "Chicken broth or water",
+        "note": ""
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "title": "Step 1: Crisp the potatoes",
+        "body": "Heat olive oil in a large skillet over medium-high heat. Add diced potatoes in one layer, season with half the salt and pepper, and cook 10-12 minutes, turning occasionally, until golden and tender."
+      },
+      {
+        "step": 2,
+        "title": "Step 2: Brown the beef",
+        "body": "Push potatoes to the edges, add ground beef and onion to the centre, and cook 5-6 minutes, breaking the beef into small crumbles, until browned. Drain excess fat if needed."
+      },
+      {
+        "step": 3,
+        "title": "Step 3: Season",
+        "body": "Stir in garlic, smoked paprika, garlic powder, onion powder and remaining salt and pepper. Cook 1 minute until fragrant."
+      },
+      {
+        "step": 4,
+        "title": "Step 4: Simmer",
+        "body": "Pour in beef broth, scrape the pan bottom, cover and simmer 3-4 minutes until potatoes are fully tender and sauce lightly coats everything."
+      },
+      {
+        "step": 5,
+        "title": "Step 5: Add cheese",
+        "body": "Sprinkle cheddar and mozzarella evenly over the skillet. Cover, reduce heat to low, and cook 2-3 minutes until melted and stretchy."
+      },
+      {
+        "step": 6,
+        "title": "Step 6: Rest",
+        "body": "Remove from heat and rest 2 minutes so the cheese sets slightly."
+      },
+      {
+        "step": 7,
+        "title": "Step 7: Serve",
+        "body": "Sprinkle parsley and serve hot straight from the skillet with a green salad or steamed vegetables."
+      }
+    ],
+    "cookingTips": [
+      "Dice potatoes small and evenly so they cook in 30 minutes.",
+      "Do not stir potatoes constantly; let them form golden edges.",
+      "Use freshly shredded cheese for the best melt.",
+      "Add bell pepper or frozen peas for extra vegetables.",
+      "A pinch of chilli flakes adds gentle heat."
+    ],
+    "storageAndReheating": [
+      "Refrigerate leftovers in an airtight container for up to 3 days.",
+      "Reheat in a skillet over medium heat with a splash of broth until hot and cheese melts again.",
+      "Freeze up to 2 months; thaw overnight before reheating."
+    ],
+    "faqs": [
+      {
+        "question": "Can I make this ahead?",
+        "answer": "Yes, cook the potatoes and beef, refrigerate, then add cheese and reheat before serving."
+      },
+      {
+        "question": "What potatoes work best?",
+        "answer": "Yukon Gold potatoes hold their shape and turn golden; russets also work."
+      },
+      {
+        "question": "Can I use ground turkey?",
+        "answer": "Yes, ground turkey or chicken works with the same seasoning."
+      },
+      {
+        "question": "How do I make it spicy?",
+        "answer": "Add chilli flakes, jalapeño or pepper jack cheese."
+      }
+    ],
+    "relatedSlugs": [
+      "turkey-taco-bowl",
+      "pizza-beans"
+    ],
+    "trending": true,
+    "quickDinner": false,
+    "equipmentNote": "Large baking tray with parchment, three shallow bowls, tongs; air fryer works too."
   }
 ]

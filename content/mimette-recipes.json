@@ -22937,5 +22937,257 @@
     "trending": true,
     "quickDinner": true,
     "equipmentNote": "One large deep skillet with a lid, a colander and four serving bowls."
+  },
+  {
+    "slug": "crispy-cheesy-cauliflower-bites",
+    "title": "Crispy Cheesy Cauliflower Bites Ready in 25 Minutes",
+    "shortDescription": "Golden crispy cheesy cauliflower bites with a crunchy Parmesan panko coating, melted cheese and a creamy garlic yogurt dip. An easy healthy snack ready in 25 minutes.",
+    "editorialIntro": "These Crispy Cheesy Cauliflower Bites turn a humble cauliflower into a snack everyone reaches for. Each floret is coated in seasoned flour, dipped in egg, then pressed into a crunchy mixture of panko, Parmesan and mozzarella before baking until deeply golden with crisp edges and a tender centre. A shower of extra Parmesan and fresh parsley makes them look as good as they taste, and the cool creamy garlic yogurt dip is perfect for dunking. They work as a healthy snack, a party appetizer, a game-day bite or a fun vegetable side dish, and they are ready in 25 minutes with simple pantry ingredients.",
+    "image": "https://cdn.jsdelivr.net/gh/Alvarado509/thespeedyspoon@main/content/images/crispy-cheesy-cauliflower-bites.jpg",
+    "imageAlt": "Crispy cheesy cauliflower bites with golden Parmesan panko coating, grated cheese, chopped parsley and creamy garlic dip on a white plate",
+    "aspect": "landscape",
+    "primaryCategory": "healthy-snacks",
+    "categories": [
+      "healthy-snacks",
+      "quick-dinners"
+    ],
+    "dietaryTags": [
+      "vegetarian"
+    ],
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "totalTimeMinutes": 25,
+    "servings": 4,
+    "difficulty": "Easy",
+    "proteinGrams": 9,
+    "publishedDate": "2027-01-02",
+    "updatedDate": "2027-01-02",
+    "author": "Mimette",
+    "keywords": [
+      "crispy cauliflower bites",
+      "cheesy cauliflower bites",
+      "healthy snacks",
+      "cauliflower snack recipe",
+      "baked cauliflower bites",
+      "parmesan cauliflower",
+      "easy appetizer",
+      "vegetarian snack",
+      "air fryer cauliflower",
+      "healthy party snacks"
+    ],
+    "ingredients": [
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-1",
+        "amount": 1,
+        "unit": "",
+        "name": "medium cauliflower (about 700 g), cut into bite-size florets"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-2",
+        "amount": 2,
+        "unit": "",
+        "name": "large eggs"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-3",
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "milk or water"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-4",
+        "amount": 0.75,
+        "unit": "cup",
+        "name": "panko breadcrumbs"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-5",
+        "amount": 0.5,
+        "unit": "cup",
+        "name": "finely grated Parmesan, plus extra to serve"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-6",
+        "amount": 0.5,
+        "unit": "cup",
+        "name": "shredded mozzarella or cheddar"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-7",
+        "amount": 0.5,
+        "unit": "cup",
+        "name": "all-purpose flour"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-8",
+        "amount": 1,
+        "unit": "tsp",
+        "name": "garlic powder"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-9",
+        "amount": 1,
+        "unit": "tsp",
+        "name": "smoked paprika"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-10",
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "onion powder"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-11",
+        "amount": 0.75,
+        "unit": "tsp",
+        "name": "fine salt"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-12",
+        "amount": 0.5,
+        "unit": "tsp",
+        "name": "black pepper"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-13",
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "olive oil or cooking spray"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-14",
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "chopped fresh parsley"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-15",
+        "amount": 0.5,
+        "unit": "cup",
+        "name": "Greek yogurt or sour cream, for the dip"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-16",
+        "amount": 2,
+        "unit": "tbsp",
+        "name": "mayonnaise, for the dip"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-17",
+        "amount": 1,
+        "unit": "tbsp",
+        "name": "lemon juice, for the dip"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-18",
+        "amount": 1,
+        "unit": "",
+        "name": "small garlic clove, finely grated, for the dip"
+      },
+      {
+        "id": "crispy-cheesy-cauliflower-bites-ing-19",
+        "amount": 1,
+        "unit": "tbsp",
+        "name": "chopped chives or parsley, for the dip"
+      }
+    ],
+    "substitutions": [
+      {
+        "ingredient": "Panko breadcrumbs",
+        "alternative": "Regular breadcrumbs, crushed cornflakes or almond flour",
+        "note": "Panko gives the crunchiest coating; almond flour makes a lower-carb version."
+      },
+      {
+        "ingredient": "Parmesan",
+        "alternative": "Pecorino Romano or extra sharp cheddar",
+        "note": "Use finely grated hard cheese so it melts into the coating instead of falling off."
+      },
+      {
+        "ingredient": "Greek yogurt dip",
+        "alternative": "Sour cream, ranch dressing or garlic aioli",
+        "note": "Greek yogurt keeps the dip light and adds a fresh tang against the rich coating."
+      },
+      {
+        "ingredient": "Cauliflower",
+        "alternative": "Broccoli florets",
+        "note": "Broccoli bites cook in the same time; keep the florets similar in size for even crisping."
+      }
+    ],
+    "instructions": [
+      {
+        "step": 1,
+        "title": "Step 1: Heat the oven and prepare the cauliflower",
+        "body": "Heat the oven to 220°C (425°F) and line a large baking tray with parchment paper. Cut the cauliflower into bite-size florets of a similar size, keeping a little stem on each piece so they are easy to dip. Pat the florets very dry with a clean towel or paper towels; removing surface moisture is the secret to a coating that sticks and crisps instead of steaming."
+      },
+      {
+        "step": 2,
+        "title": "Step 2: Set up the coating stations",
+        "body": "Put the flour in a shallow bowl. In a second bowl, whisk the eggs with the milk until smooth. In a third wide bowl, mix the panko, Parmesan, mozzarella, garlic powder, smoked paprika, onion powder, salt and black pepper with your fingers so the cheese is evenly distributed through the crumbs."
+      },
+      {
+        "step": 3,
+        "title": "Step 3: Coat each floret",
+        "body": "Working with a few florets at a time, toss them in the flour and shake off the excess. Dip them into the egg, letting the extra drip back into the bowl, then press them firmly into the cheesy panko mixture, turning and pressing with your fingers so every side is covered. Place the coated bites on the prepared tray with a little space between each one; crowding makes them steam instead of crisp."
+      },
+      {
+        "step": 4,
+        "title": "Step 4: Oil the coating",
+        "body": "Drizzle the olive oil evenly over the bites or mist them generously with cooking spray. This light coating of fat is what turns the panko deep golden and crunchy in the oven, so do not skip it, especially on any pale, dry-looking crumbs."
+      },
+      {
+        "step": 5,
+        "title": "Step 5: Bake until golden and crisp",
+        "body": "Bake for 14 to 16 minutes, turning the bites over halfway with tongs, until the coating is deep golden brown, the cheese has melted into crisp edges and a knife slides easily into the centre of a floret. If you want extra colour, grill under the broiler for 1 minute at the end, watching closely so the cheese does not burn."
+      },
+      {
+        "step": 6,
+        "title": "Step 6: Make the creamy garlic dip",
+        "body": "While the bites bake, stir the Greek yogurt, mayonnaise, lemon juice, grated garlic, chopped chives and a pinch of salt and pepper together in a small bowl. Taste and add more lemon for brightness or more garlic for punch. Keep the dip cold in the fridge until serving so the contrast with the hot bites is at its best."
+      },
+      {
+        "step": 7,
+        "title": "Step 7: Finish and serve hot",
+        "body": "Transfer the hot cauliflower bites to a serving plate, shower them with extra grated Parmesan and the chopped parsley, and set the bowl of creamy garlic dip in the middle or on the side. Serve immediately while the coating is at its crunchiest, with lemon wedges if you like a fresh squeeze over the top."
+      }
+    ],
+    "cookingTips": [
+      "Dry florets are essential: wet cauliflower makes the coating slide off and steam instead of crisp.",
+      "Press the panko mixture on firmly with your fingers; a loose coating falls off in the oven.",
+      "Leave space between the bites on the tray so hot air can circulate and crisp every side.",
+      "Air fryer option: cook at 200°C (400°F) for 10 to 12 minutes, shaking the basket halfway.",
+      "Serve within a few minutes of baking; like all crispy coatings, these are crunchiest straight from the oven."
+    ],
+    "storageAndReheating": [
+      "Store cooled leftover bites in an airtight container in the fridge for up to 3 days, keeping the dip separate.",
+      "Reheat in a 200°C (400°F) oven or air fryer for 5 to 7 minutes until hot and crisp again; avoid the microwave, which makes the coating soft.",
+      "The dip keeps in the fridge for up to 4 days; stir before serving.",
+      "Freezing is not recommended, as the coating loses its crunch after thawing."
+    ],
+    "faqs": [
+      {
+        "question": "Are crispy cauliflower bites healthy?",
+        "answer": "Yes, compared with deep-fried snacks. These are baked with a light panko and cheese coating and served with a Greek yogurt dip, so you get fibre, protein and big flavour with much less oil."
+      },
+      {
+        "question": "Can I make cauliflower bites in the air fryer?",
+        "answer": "Absolutely. Air fry at 200°C (400°F) for 10 to 12 minutes, shaking the basket halfway, until deep golden and crisp. Work in batches so the bites are not crowded."
+      },
+      {
+        "question": "Why did my coating fall off?",
+        "answer": "Usually the florets were wet or the crumbs were not pressed on. Pat the cauliflower dry, shake off excess flour and egg, and press the cheesy panko firmly onto every side."
+      },
+      {
+        "question": "What dips go well with cauliflower bites?",
+        "answer": "The creamy garlic yogurt dip in this recipe, ranch, garlic aioli, marinara sauce, buffalo sauce or a spicy sriracha mayo all work beautifully."
+      }
+    ],
+    "relatedSlugs": [
+      "turkey-taco-bowl",
+      "crispy-cheesy-shrimp-empanadas",
+      "pizza-beans"
+    ],
+    "trending": true,
+    "quickDinner": false,
+    "equipmentNote": "Large baking tray with parchment, three shallow bowls, tongs; air fryer works too."
   }
 ]
